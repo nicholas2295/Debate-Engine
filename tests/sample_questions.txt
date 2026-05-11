@@ -1,0 +1,5 @@
+Is remote work better than working in an office?
+Should companies adopt a 4-day work week?
+Is Python a better language than JavaScript for beginners?
+Does AI make programmers more productive or more lazy?
+Should every company use microservices instead of a monolith?
